@@ -84,11 +84,7 @@ To access the UConn Health HPC file system, search for and select, the `UCHC Glo
 ![](img/globus-uchc-server.png){width=500}
 
 #### File Paths
-Navigation to your home directory mirrors the cluster file system. You can access your home directory by entering `/home/FCAM/<user>` in the **path** text field.
-
-Navigation to other directories has one minor but unintuitive difference. The root of the cluster file system is `/globus` instead of `/`. So, for example, to access the `/seqdata` directory you would enter `/globus/seqdata` in the **Path** text field.
-
-![](img/globus-root.png){width=500}
+Upon opening the UCHC Globus Server Collection, you will be directed to your home directory. Navigation within the UCHC Globus Server collection has the same structure as the cluster file system. Simply enter the path to the directory you want to access in the **Path** text field. 
 
 ## Transferring Files Locally
 In order to transfer files to a local computer, you will need to install the [Globus Connect Personal](https://www.globus.org/globus-connect-personal) application.
